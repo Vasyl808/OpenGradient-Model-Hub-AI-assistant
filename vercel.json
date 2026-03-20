@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/og-api/:path*",
+      "destination": "https://hub-api.opengradient.ai/api/v0/:path*"
+    }
+  ]
+}

@@ -223,11 +223,11 @@ export async function smartSearch(input: string): Promise<SearchResult> {
       candidates: scored.slice(0, 5).map((s) => s.model),
       source: 'fuzzy',
     };
-  } catch (err) {
+    } catch (err) {
     return {
       model: null,
       candidates: [],
-      error: `Failed to connect to OpenGradient Hub: ${err instanceof Error ? err.message : 'Unknown error'}. Make sure you are running the app with "npm run dev" (the proxy is needed).`,
+      error: `Failed to connect to OpenGradient Hub: ${err instanceof Error ? err.message : 'Unknown error'}.`,
       source: 'not_found',
     };
   }
