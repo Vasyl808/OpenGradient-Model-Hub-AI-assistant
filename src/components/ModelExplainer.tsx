@@ -8,7 +8,7 @@ const renderText = (str: string) => {
 };
 
 interface ChatMsg {
-  role: 'user' | 'assistant';
+  role: 'system' | 'user' | 'assistant';
   content: string;
 }
 
