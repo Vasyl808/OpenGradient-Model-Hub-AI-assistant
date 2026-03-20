@@ -1,6 +1,6 @@
 import type { OGModel, OGModelRaw, OGApiResponse, SearchResult } from '../types/model';
 
-const BASE = '/og-api';
+const BASE = 'https://hub-api.opengradient.ai/api/v0';
 
 const HEADERS = {
   'Accept': 'application/json',

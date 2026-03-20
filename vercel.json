@@ -1,8 +1,0 @@
-{
-  "rewrites": [
-    {
-      "source": "/og-api/:path*",
-      "destination": "/api/og-proxy?path=:path*"
-    }
-  ]
-}
